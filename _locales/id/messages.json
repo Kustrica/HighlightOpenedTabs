@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"Lisensi ikon"},
+  "iconPickerLicenses": {
+    "message": "Lisensi ikon"
+  },
   "extensionName": {
     "message": "Highlight Opened Tabs",
     "description": "Name of the extension"
@@ -176,5 +178,14 @@
   },
   "languageUpdated": {
     "message": "Language updated. Reloading..."
+  },
+  "reviewBannerTitle": {
+    "message": "Suka dengan Highlight Opened Tabs?"
+  },
+  "reviewBannerDesc": {
+    "message": "Silakan tulis ulasan di Firefox Add-ons. Ini sangat membantu pengembangan ekstensi."
+  },
+  "reviewBannerButton": {
+    "message": "Tulis ulasan"
   }
 }

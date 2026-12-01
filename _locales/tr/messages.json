@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"Simge lisansları"},
+  "iconPickerLicenses": {
+    "message": "Simge lisansları"
+  },
   "extensionName": {
     "message": "Highlight Opened Tabs",
     "description": "Name of the extension"
@@ -176,5 +178,14 @@
   },
   "languageUpdated": {
     "message": "Language updated. Reloading..."
+  },
+  "reviewBannerTitle": {
+    "message": "Highlight Opened Tabs hoşunuza gitti mi?"
+  },
+  "reviewBannerDesc": {
+    "message": "Lütfen Firefox Add-ons üzerinde bir yorum bırakın. Bu, eklentinin gelişmesine çok yardımcı olur."
+  },
+  "reviewBannerButton": {
+    "message": "Yorum yaz"
   }
 }

@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"Лицензии значков"},
+  "iconPickerLicenses": {
+    "message": "Лицензии значков"
+  },
   "extensionName": {
     "message": "Highlight Opened Tabs",
     "description": "Name of the extension"
@@ -173,5 +175,14 @@
   },
   "grantDenied": {
     "message": "Разрешение не выдано. Наведение на ссылки не будет работать, пока не разрешите."
+  },
+  "reviewBannerTitle": {
+    "message": "Нравится Highlight Opened Tabs?"
+  },
+  "reviewBannerDesc": {
+    "message": "Пожалуйста, оставьте отзыв на Firefox Add-ons. Это очень помогает развитию расширения."
+  },
+  "reviewBannerButton": {
+    "message": "Оставить отзыв"
   }
 }

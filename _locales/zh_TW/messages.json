@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"圖示授權"},
+  "iconPickerLicenses": {
+    "message": "圖示授權"
+  },
   "extensionName": {
     "message": "Highlight Opened Tabs",
     "description": "Name of the extension"
@@ -176,5 +178,14 @@
   },
   "languageUpdated": {
     "message": "Language updated. Reloading..."
+  },
+  "reviewBannerTitle": {
+    "message": "喜歡 Highlight Opened Tabs 嗎？"
+  },
+  "reviewBannerDesc": {
+    "message": "歡迎在 Firefox Add-ons 上留下評價，這能大幅幫助擴充功能持續改進。"
+  },
+  "reviewBannerButton": {
+    "message": "撰寫評價"
   }
 }

@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"Giấy phép biểu tượng"},
+  "iconPickerLicenses": {
+    "message": "Giấy phép biểu tượng"
+  },
   "extensionName": {
     "message": "Highlight Opened Tabs",
     "description": "Name of the extension"
@@ -176,5 +178,14 @@
   },
   "languageUpdated": {
     "message": "Language updated. Reloading..."
+  },
+  "reviewBannerTitle": {
+    "message": "Bạn thích Highlight Opened Tabs?"
+  },
+  "reviewBannerDesc": {
+    "message": "Hãy để lại đánh giá trên Firefox Add-ons. Điều đó giúp tiện ích phát triển rất nhiều."
+  },
+  "reviewBannerButton": {
+    "message": "Viết đánh giá"
   }
 }

@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"아이콘 라이선스"},
+  "iconPickerLicenses": {
+    "message": "아이콘 라이선스"
+  },
   "extensionName": {
     "message": "Highlight Opened Tabs",
     "description": "Name of the extension"
@@ -176,5 +178,14 @@
   },
   "languageUpdated": {
     "message": "Language updated. Reloading..."
+  },
+  "reviewBannerTitle": {
+    "message": "Highlight Opened Tabs이(가) 마음에 드시나요?"
+  },
+  "reviewBannerDesc": {
+    "message": "Firefox Add-ons에 리뷰를 남겨 주세요. 확장 프로그램 성장에 큰 도움이 됩니다."
+  },
+  "reviewBannerButton": {
+    "message": "리뷰 작성"
   }
 }

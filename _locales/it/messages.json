@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"Licenze delle icone"},
+  "iconPickerLicenses": {
+    "message": "Licenze delle icone"
+  },
   "extensionName": {
     "message": "Highlight Opened Tabs",
     "description": "Name of the extension"
@@ -176,5 +178,14 @@
   },
   "languageUpdated": {
     "message": "Language updated. Reloading..."
+  },
+  "reviewBannerTitle": {
+    "message": "Ti piace Highlight Opened Tabs?"
+  },
+  "reviewBannerDesc": {
+    "message": "Lascia una recensione su Firefox Add-ons. Aiuta molto la crescita dell'estensione."
+  },
+  "reviewBannerButton": {
+    "message": "Scrivi una recensione"
   }
 }

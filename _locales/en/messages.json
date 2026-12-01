@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"Icon licenses"},
+  "iconPickerLicenses": {
+    "message": "Icon licenses"
+  },
   "extensionName": {
     "message": "Highlight Opened Tabs",
     "description": "Name of the extension"
@@ -173,5 +175,14 @@
   },
   "grantDenied": {
     "message": "Permission was not granted. Link hover will not work until you allow it."
+  },
+  "reviewBannerTitle": {
+    "message": "Enjoying Highlight Opened Tabs?"
+  },
+  "reviewBannerDesc": {
+    "message": "Please leave a review on Firefox Add-ons. It really helps the extension grow."
+  },
+  "reviewBannerButton": {
+    "message": "Leave a review"
   }
 }

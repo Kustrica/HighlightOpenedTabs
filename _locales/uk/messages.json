@@ -1,5 +1,7 @@
 {
-    "iconPickerLicenses": {"message":"Ліцензії значків"},
+  "iconPickerLicenses": {
+    "message": "Ліцензії значків"
+  },
   "extensionName": {
     "message": "Highlight Opened Tabs",
     "description": "Name of the extension"
@@ -176,5 +178,14 @@
   },
   "languageUpdated": {
     "message": "Language updated. Reloading..."
+  },
+  "reviewBannerTitle": {
+    "message": "Подобається Highlight Opened Tabs?"
+  },
+  "reviewBannerDesc": {
+    "message": "Будь ласка, залиште відгук на Firefox Add-ons. Це дуже допомагає розвитку розширення."
+  },
+  "reviewBannerButton": {
+    "message": "Залишити відгук"
   }
 }
